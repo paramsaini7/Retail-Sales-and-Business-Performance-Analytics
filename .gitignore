@@ -1,0 +1,30 @@
+# Original dataset
+data/raw/
+
+# Private reports and documents
+reports/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Exclude detailed processed data
+data/processed/online_retail_cleaned.csv
+data/processed/excluded_transactions.csv
+data/processed/customer_rfm.csv
