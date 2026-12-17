@@ -156,6 +156,15 @@ The United Kingdom contributed approximately 84.6% of gross positive-sales reven
 
 5. Place the dataset in the appropriate raw data directory and run the relevant Python scripts from the `src/` directory.
 
+## Project Visualizations
+
+### Top Products by Quantity Sold
+
+![Top Products by Quantity](results/figures/top_products_quantity.png)
+
+### Top Products by Revenue
+
+![Top Products by Revenue](results/figures/top_products_revenue.png)
 ## Author
 
 **Paramjeet Saini**
