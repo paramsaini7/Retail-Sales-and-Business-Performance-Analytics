@@ -158,6 +158,14 @@ The United Kingdom contributed approximately 84.6% of gross positive-sales reven
 
 ## Project Visualizations
 
+### Monthly Sales Trend
+
+![Monthly Revenue](results/figures/monthly_revenue.png)
+
+### Country-wise Revenue
+
+![Country Revenue](results/figures/country_revenue.png)
+
 ### Top Products by Quantity Sold
 
 ![Top Products by Quantity](results/figures/top_products_quantity.png)
@@ -165,6 +173,11 @@ The United Kingdom contributed approximately 84.6% of gross positive-sales reven
 ### Top Products by Revenue
 
 ![Top Products by Revenue](results/figures/top_products_revenue.png)
+
+### Top Customers
+
+![Top Customers](results/figures/top_customers.png)
+
 ## Author
 
 **Paramjeet Saini**
