@@ -85,6 +85,60 @@ The original dataset is not included in this repository.
 - Customer segmentation identified loyal customers, big spenders, at-risk customers, and recent customers.
 
 *Note: Revenue represents gross positive-sales revenue and is not net of returns or refunds.*
+## Results and Analysis
+
+### 1. Overall Business Performance
+
+| Metric | Result |
+|---|---:|
+| Gross Positive-Sales Revenue | £10,642,110.80 |
+| Total Invoices | 19,960 |
+| Identified Customers | 4,338 |
+| Total Units Sold | 5,572,420 |
+| Average Order Value | £533.17 |
+
+### 2. Country-wise Sales Analysis
+
+| Country | Revenue |
+|---|---:|
+| United Kingdom | £9,001,744.09 |
+| Netherlands | £285,446.34 |
+| EIRE | £283,140.52 |
+| Germany | £228,678.40 |
+| France | £209,625.37 |
+
+The United Kingdom contributed approximately 84.6% of gross positive-sales revenue.
+
+### 3. Top Performing Products
+
+| Product | Revenue |
+|---|---:|
+| REGENCY CAKESTAND 3 TIER | £174,156.54 |
+| PAPER CRAFT LITTLE BIRDIE | £168,469.60 |
+| WHITE HANGING HEART T-LIGHT HOLDER | £104,284.24 |
+| PARTY BUNTING | £99,445.23 |
+| JUMBO BAG RED RETROSPOT | £94,159.81 |
+
+### 4. Customer Segmentation
+
+| Customer Segment | Customers |
+|---|---:|
+| Loyal Customers | 1,121 |
+| Big Spenders | 114 |
+| At Risk | 661 |
+| Recent Customers | 184 |
+| Others | 2,258 |
+
+### 5. Key Business Insights
+
+- The United Kingdom generated the largest share of revenue.
+- November 2011 recorded the highest monthly revenue.
+- RFM analysis helped identify loyal, high-value, and at-risk customers.
+- Product analysis identified the highest-revenue merchandise.
+
+**Note:** Revenue represents gross positive-sales revenue and is not net of returns or refunds. Customer segments use rule-based classification.
+
+
 
 ## How to Run
 
